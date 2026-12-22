@@ -1,0 +1,11 @@
+F407/.metadata/
+F407/.settings/
+F407/Debug/
+F407/Release/
+*.launch
+*.elf
+*.hex
+*.bin
+*.o
+*.d
+*.map   
