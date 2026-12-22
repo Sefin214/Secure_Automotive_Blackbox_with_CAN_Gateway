@@ -60,8 +60,8 @@ all: main-build
 main-build: F407blink.elf secondary-outputs
 
 # Tool invocations
-F407blink.elf F407blink.map: $(OBJS) $(USER_OBJS) C:\Users\sefin\Desktop\can_bus_health_monitor\F407\F407blink\STM32F407VGTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "F407blink.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\sefin\Desktop\can_bus_health_monitor\F407\F407blink\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="F407blink.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+F407blink.elf F407blink.map: $(OBJS) $(USER_OBJS) C:\Users\BENPAUL\Documents\Can_Health\Secure_Automotive_Blackbox_with_CAN_Gateway\F407\F407blink\STM32F407VGTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "F407blink.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\BENPAUL\Documents\Can_Health\Secure_Automotive_Blackbox_with_CAN_Gateway\F407\F407blink\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="F407blink.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
