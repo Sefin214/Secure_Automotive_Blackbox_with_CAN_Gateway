@@ -1,0 +1,10 @@
+16:12:18 **** Incremental Build of configuration Debug for project stmf407blink ****
+make -j20 all 
+arm-none-eabi-size  stmf407blink.elf 
+   text	   data	    bss	    dec	    hex	filename
+   6120	     12	   1572	   7704	   1e18	stmf407blink.elf
+Finished building: default.size.stdout
+ 
+
+16:12:18 Build Finished. 0 errors, 0 warnings. (took 186ms)
+
